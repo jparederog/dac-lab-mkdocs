@@ -1,3 +1,5 @@
-site_name: Documentación Seguimiento Licitaciones
+site_name: Documentación Técnica
 theme:
   name: material
+repo_url: https://github.com/jparederog/dac-lab-mkdocs
+repo_name: dac-lab-mkdocs
